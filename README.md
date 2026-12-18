@@ -1,8 +1,8 @@
 <div align="center">
 
-# chichi
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=3000&pause=1500&color=FFFFFF&center=true&vCenter=true&width=350&height=45&lines=chichi;x7ars" alt="chichi" />
 
-**self-taught developer · germany**
+<p><code>self-taught developer · germany</code></p>
 
 <a href="https://www.x7ars.xyz"><img src="https://img.shields.io/badge/x7ars.xyz-0a0a0a?style=for-the-badge&logo=safari&logoColor=ffffff" alt="Website" /></a>
 <a href="https://discord.com"><img src="https://img.shields.io/badge/discord:_x7ars-0a0a0a?style=for-the-badge&logo=discord&logoColor=ffffff" alt="Discord" /></a>
