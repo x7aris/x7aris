@@ -23,6 +23,6 @@
 
 ---
 
-<p align="center">
-  <em>"Talk is cheap. Show me the code."</em> — <strong>Linus Torvalds</strong>
-</p>
+<div align="center">
+  <img src="https://img.shields.io/badge/%22Talk_is_cheap._Show_me_the_code.%22_%E2%80%94_Linus_Torvalds-0a0a0a?style=for-the-badge" alt="Quote" />
+</div>
