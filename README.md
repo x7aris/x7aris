@@ -12,14 +12,23 @@
 
 ---
 
+<div align="center">
+
 ### Tech Stack
 
-| Area | Technologies |
-| :--- | :--- |
-| **Web** | ![HTML5](https://img.shields.io/badge/HTML5-0a0a0a?style=for-the-badge&logo=html5&logoColor=ffffff) ![CSS3](https://img.shields.io/badge/CSS3-0a0a0a?style=for-the-badge&logo=css3&logoColor=ffffff) ![JavaScript](https://img.shields.io/badge/JavaScript-0a0a0a?style=for-the-badge&logo=javascript&logoColor=ffffff) ![TypeScript](https://img.shields.io/badge/TypeScript-0a0a0a?style=for-the-badge&logo=typescript&logoColor=ffffff) ![Node.js](https://img.shields.io/badge/Node.js-0a0a0a?style=for-the-badge&logo=nodedotjs&logoColor=ffffff) |
-| **FiveM** | ![Lua](https://img.shields.io/badge/Lua-0a0a0a?style=for-the-badge&logo=lua&logoColor=ffffff) ![C#](https://img.shields.io/badge/C%23-0a0a0a?style=for-the-badge&logo=sharp&logoColor=ffffff) ![FiveM](https://img.shields.io/badge/FiveM_/_NUI-0a0a0a?style=for-the-badge&logo=fivem&logoColor=ffffff) |
-| **Low-Level** | ![C++](https://img.shields.io/badge/C%2B%2B-0a0a0a?style=for-the-badge&logo=cplusplus&logoColor=ffffff) ![C](https://img.shields.io/badge/C-0a0a0a?style=for-the-badge&logo=c&logoColor=ffffff) ![WinAPI](https://img.shields.io/badge/WinAPI-0a0a0a?style=for-the-badge&logo=dotnet&logoColor=ffffff) ![ImGui](https://img.shields.io/badge/ImGui-0a0a0a?style=for-the-badge&logo=opengl&logoColor=ffffff) |
-| **Tools** | ![Git](https://img.shields.io/badge/Git-0a0a0a?style=for-the-badge&logo=git&logoColor=ffffff) ![GitHub](https://img.shields.io/badge/GitHub-0a0a0a?style=for-the-badge&logo=github&logoColor=ffffff) ![PowerShell](https://img.shields.io/badge/PowerShell-0a0a0a?style=for-the-badge&logo=powershell&logoColor=ffffff) |
+**Web**<br/>
+![HTML5](https://img.shields.io/badge/HTML5-0a0a0a?style=for-the-badge&logo=html5&logoColor=ffffff) ![CSS3](https://img.shields.io/badge/CSS3-0a0a0a?style=for-the-badge&logo=css3&logoColor=ffffff) ![JavaScript](https://img.shields.io/badge/JavaScript-0a0a0a?style=for-the-badge&logo=javascript&logoColor=ffffff) ![TypeScript](https://img.shields.io/badge/TypeScript-0a0a0a?style=for-the-badge&logo=typescript&logoColor=ffffff) ![Node.js](https://img.shields.io/badge/Node.js-0a0a0a?style=for-the-badge&logo=nodedotjs&logoColor=ffffff)
+
+**FiveM**<br/>
+![Lua](https://img.shields.io/badge/Lua-0a0a0a?style=for-the-badge&logo=lua&logoColor=ffffff) ![C#](https://img.shields.io/badge/C%23-0a0a0a?style=for-the-badge&logo=sharp&logoColor=ffffff) ![FiveM](https://img.shields.io/badge/FiveM_/_NUI-0a0a0a?style=for-the-badge&logo=fivem&logoColor=ffffff)
+
+**Low-Level**<br/>
+![C++](https://img.shields.io/badge/C%2B%2B-0a0a0a?style=for-the-badge&logo=cplusplus&logoColor=ffffff) ![C](https://img.shields.io/badge/C-0a0a0a?style=for-the-badge&logo=c&logoColor=ffffff) ![WinAPI](https://img.shields.io/badge/WinAPI-0a0a0a?style=for-the-badge&logo=dotnet&logoColor=ffffff) ![ImGui](https://img.shields.io/badge/ImGui-0a0a0a?style=for-the-badge&logo=opengl&logoColor=ffffff)
+
+**Tools**<br/>
+![Git](https://img.shields.io/badge/Git-0a0a0a?style=for-the-badge&logo=git&logoColor=ffffff) ![GitHub](https://img.shields.io/badge/GitHub-0a0a0a?style=for-the-badge&logo=github&logoColor=ffffff) ![PowerShell](https://img.shields.io/badge/PowerShell-0a0a0a?style=for-the-badge&logo=powershell&logoColor=ffffff)
+
+</div>
 
 ---
 
