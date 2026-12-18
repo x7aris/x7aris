@@ -23,10 +23,6 @@
 
 ---
 
-### Projects
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[x7ars.xyz](https://www.x7ars.xyz)** | Personal website & Bento hub | ![HTML5](https://img.shields.io/badge/HTML5-121212?style=flat-square&logo=html5&logoColor=ffffff) ![CSS3](https://img.shields.io/badge/CSS3-121212?style=flat-square&logo=css3&logoColor=ffffff) ![JavaScript](https://img.shields.io/badge/JavaScript-121212?style=flat-square&logo=javascript&logoColor=ffffff) |
-| **FiveM Resources** | Custom scripts & NUI interfaces | ![Lua](https://img.shields.io/badge/Lua-121212?style=flat-square&logo=lua&logoColor=ffffff) ![C#](https://img.shields.io/badge/C%23-121212?style=flat-square&logo=sharp&logoColor=ffffff) ![FiveM](https://img.shields.io/badge/FiveM-121212?style=flat-square&logo=fivem&logoColor=ffffff) |
-| **Low-Level Tools** | Native Windows utilities & UI | ![C++](https://img.shields.io/badge/C%2B%2B-121212?style=flat-square&logo=cplusplus&logoColor=ffffff) ![WinAPI](https://img.shields.io/badge/WinAPI-121212?style=flat-square&logo=dotnet&logoColor=ffffff) ![ImGui](https://img.shields.io/badge/ImGui-121212?style=flat-square&logo=opengl&logoColor=ffffff) |
+<p align="center">
+  <em>"Talk is cheap. Show me the code."</em> — <strong>Linus Torvalds</strong>
+</p>
