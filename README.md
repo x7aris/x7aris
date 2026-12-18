@@ -13,5 +13,5 @@
 ---
 
 <div align="center">
-  <img src="https://img.shields.io/badge/%22Talk_is_cheap._Show_me_the_code.%22_%E2%80%94_Linus_Torvalds-0a0a0a?style=for-the-badge" alt="Quote" />
+  <img src="https://img.shields.io/badge/Talk_is_cheap._Show_me_the_code.-0a0a0a?style=for-the-badge" alt="Quote" />
 </div>
