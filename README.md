@@ -23,14 +23,10 @@
 
 ---
 
-### Featured
+### Projects
 
-<p align="center">
-  <a href="https://github.com/x7aris/x7ars.xyz">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=x7aris&repo=x7ars.xyz&bg_color=0a0a0a&border_color=262626&title_color=ffffff&text_color=e5e5e5&icon_color=ffffff&hide_border=false" alt="x7ars.xyz" />
-  </a>
-</p>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=x7aris&color=121212&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
-</div>
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| **[x7ars.xyz](https://www.x7ars.xyz)** | Personal website & Bento hub | ![HTML5](https://img.shields.io/badge/HTML5-121212?style=flat-square&logo=html5&logoColor=ffffff) ![CSS3](https://img.shields.io/badge/CSS3-121212?style=flat-square&logo=css3&logoColor=ffffff) ![JavaScript](https://img.shields.io/badge/JavaScript-121212?style=flat-square&logo=javascript&logoColor=ffffff) |
+| **FiveM Resources** | Custom scripts & NUI interfaces | ![Lua](https://img.shields.io/badge/Lua-121212?style=flat-square&logo=lua&logoColor=ffffff) ![C#](https://img.shields.io/badge/C%23-121212?style=flat-square&logo=sharp&logoColor=ffffff) ![FiveM](https://img.shields.io/badge/FiveM-121212?style=flat-square&logo=fivem&logoColor=ffffff) |
+| **Low-Level Tools** | Native Windows utilities & UI | ![C++](https://img.shields.io/badge/C%2B%2B-121212?style=flat-square&logo=cplusplus&logoColor=ffffff) ![WinAPI](https://img.shields.io/badge/WinAPI-121212?style=flat-square&logo=dotnet&logoColor=ffffff) ![ImGui](https://img.shields.io/badge/ImGui-121212?style=flat-square&logo=opengl&logoColor=ffffff) |
