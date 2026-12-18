@@ -23,9 +23,14 @@
 
 ---
 
-### GitHub Stats
+### Featured
 
 <p align="center">
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=x7aris&background=0a0a0a&border=262626&stroke=262626&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=e5e5e5&sideLabels=8a8a8a&dates=8a8a8a&hide_border=false" alt="GitHub Streak" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=x7aris&show_icons=true&bg_color=0a0a0a&border_color=262626&title_color=ffffff&text_color=e5e5e5&icon_color=ffffff&hide_border=false" alt="GitHub Stats" />
+  <a href="https://github.com/x7aris/x7ars.xyz">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=x7aris&repo=x7ars.xyz&bg_color=0a0a0a&border_color=262626&title_color=ffffff&text_color=e5e5e5&icon_color=ffffff&hide_border=false" alt="x7ars.xyz" />
+  </a>
 </p>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=x7aris&color=121212&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
+</div>
